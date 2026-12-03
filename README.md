@@ -1,6 +1,6 @@
 # Bienvenido a la entrada principal a este repositorio
-## Una vista completa de los programas que tengo
-### actualizado |03/12/2026|
+### Una vista general del repositorio
+#### actualizado |03/12/2026|
 
 
 **antes de empezar**
