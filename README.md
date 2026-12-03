@@ -1,8 +1,8 @@
 # Bienvenido a la entrada principal a este repositorio
 ### Una vista general del repositorio
 #### actualizado |03/12/2026|
-
-
+-
+-
 **antes de empezar**
 Algunos programas *pueden* estar en desarrollo
 
