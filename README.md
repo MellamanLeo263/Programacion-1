@@ -50,6 +50,13 @@ Para ejecutar un programa, tenemos dos opciones:
   | :--- |
   | python C:\Users\morta\OneDrive\Desktop\Ultimate_TIC_TAC_TOE\Ultimate_TIC_TAC_TOE.py |
   
+  #
+  ![Ejecucion del programa](Capturas/Foto.png)
+
+  #
+  ## Autor ##
+  Leonardo Mariscal Villalobos
+  
   
 
   
